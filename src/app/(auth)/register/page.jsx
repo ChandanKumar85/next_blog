@@ -35,6 +35,7 @@ export default function Register() {
         </div>
         <div className="flex items-end gap-4">
           <button
+            type="submit"
             disabled={isPending}
             className="p-2 bg-black text-white rounded-xl w-[200px]"
           >
